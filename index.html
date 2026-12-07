@@ -12,12 +12,12 @@
 <meta property="og:title" content="호야뷰티 HOYA BEAUTY · 대전 슬리밍 · 리프팅 · 피부" />
 <meta property="og:description" content="얼굴형 | 바디 | 피부까지 한곳에서, 호야뷰티" />
 <meta property="og:url" content="https://hoya-beauty-sample.lgt3232.workers.dev/" />
-<meta property="og:image" content="https://hoya-beauty-sample.lgt3232.workers.dev/og-hb-v01.jpg" />
+<meta property="og:image" content="https://hoya-beauty-sample.lgt3232.workers.dev/og-hb-v02.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
-<link rel="icon" href="favicon-v01.png" type="image/png" />
+<link rel="icon" href="favicon-v02.png" type="image/png" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -25,7 +25,7 @@
   "name": "호야뷰티",
   "alternateName": "HOYA BEAUTY",
   "url": "https://hoya-beauty-sample.lgt3232.workers.dev/",
-  "image": "https://hoya-beauty-sample.lgt3232.workers.dev/og-hb-v01.jpg",
+  "image": "https://hoya-beauty-sample.lgt3232.workers.dev/og-hb-v02.jpg",
   "telephone": "+82-507-1332-6381",
   "priceRange": "90,000원 - 239,000원",
   "address": { "@type": "PostalAddress", "streetAddress": "월평로 67 3층", "addressLocality": "서구", "addressRegion": "대전광역시", "addressCountry": "KR" },
@@ -39,7 +39,7 @@
 @font-face{ font-family:"HB Display"; font-style:italic; font-weight:400 700; font-display:swap; src:url("hb-bodoni-italic-v01.woff2") format("woff2"); }
 @font-face{ font-family:"HB Sans"; font-style:normal; font-weight:300 700; font-display:swap; src:url("hb-pretendard-v01.woff2") format("woff2"); }
 
-/* 호야뷰티 · "Neon Noir" (v0.1) — 사장님 시그니처 「블랙에 형광」 · 매장 간판의 형광 연두(#62FC03) 네온 · 고급형(얇은 선 · 넉넉한 여백 · 하이 콘트라스트 세리프) · 모서리 2px */
+/* 호야뷰티 · "Neon Noir" (v0.1) — 사장님 시그니처 「블랙에 형광」 · 매장 간판의 형광 연두 네온(v0.1.1부터 #7AD83C로 톤 다운) · 고급형(얇은 선 · 넉넉한 여백 · 하이 콘트라스트 세리프) · 모서리 2px */
 :root{
   --black:#0A0A0A;
   --panel:#121212;
@@ -47,9 +47,9 @@
   --line:#2A2A2A;
   --white:#F3F3F0;
   --soft:#A9A9A4;      /* 검정 8.4 */
-  --neon:#62FC03;      /* 인스타 「HOYA」 실측 */
+  --neon:#7AD83C;      /* v0.1.1 다올: 인스타 「HOYA」 실측 #62FC03이 너무 쨍해 채도 · 밝기 낮춤 */
   --neon-d:#4FD400;
-  --glow:rgba(98,252,3,.45);
+  --glow:rgba(122,216,60,.3);
   --display:"HB Display", "HB Sans", serif;
   --sans:"HB Sans", system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   --r:2px;
@@ -70,7 +70,7 @@ section[id]{ scroll-margin-top:112px; }
 :focus-visible{ outline:2px solid var(--neon); outline-offset:3px; }
 .skip{ position:absolute; left:-9999px; top:8px; background:var(--neon); color:var(--black); padding:8px 12px; z-index:300; }
 .skip:focus{ left:8px; }
-.neon{ color:var(--neon); text-shadow:0 0 6px var(--glow), 0 0 22px rgba(98,252,3,.28); }
+.neon{ color:var(--neon); text-shadow:0 0 5px var(--glow), 0 0 16px rgba(122,216,60,.14); }
 
 .label{ font-size:.74rem; font-weight:600; letter-spacing:.24em; text-transform:uppercase; color:var(--neon); }
 
@@ -78,7 +78,7 @@ section[id]{ scroll-margin-top:112px; }
 .btn{ display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:52px; padding:.8em 1.7em; border:1px solid var(--white); border-radius:var(--r); background:transparent; color:var(--white); font-size:.95rem; font-weight:500; letter-spacing:.02em; transition:background .25s ease, color .25s ease, box-shadow .25s ease; }
 .btn.main{ background:var(--neon); border-color:var(--neon); color:var(--black); font-weight:600; box-shadow:0 0 22px -6px var(--glow); }
 .btn svg{ width:17px; height:17px; flex:none; }
-@media (hover:hover){ .btn:hover{ background:var(--white); color:var(--black); } .btn.main:hover{ background:#7DFF2E; box-shadow:0 0 30px -4px var(--glow); } }
+@media (hover:hover){ .btn:hover{ background:var(--white); color:var(--black); } .btn.main:hover{ background:#8EE256; box-shadow:0 0 30px -4px var(--glow); } }
 .btns{ display:flex; flex-wrap:wrap; gap:10px; }
 
 /* 헤더 */
@@ -96,9 +96,9 @@ section[id]{ scroll-margin-top:112px; }
 
 /* 히어로 · 네온 간판 */
 .hero{ position:relative; overflow:hidden; text-align:center; }
-.hero::before{ content:""; position:absolute; left:50%; top:46%; width:min(900px,120vw); height:min(520px,80vw); transform:translate(-50%,-50%); background:radial-gradient(closest-side, rgba(98,252,3,.13), transparent 70%); pointer-events:none; }
+.hero::before{ content:""; position:absolute; left:50%; top:46%; width:min(900px,120vw); height:min(520px,80vw); transform:translate(-50%,-50%); background:radial-gradient(closest-side, rgba(122,216,60,.08), transparent 70%); pointer-events:none; }
 .hero .wrap{ position:relative; padding-top:clamp(72px,11vw,148px); padding-bottom:clamp(80px,11vw,148px); }
-.sign{ display:inline-block; max-width:100%; padding:clamp(22px,4vw,44px) clamp(14px,5vw,64px); border:1px solid rgba(98,252,3,.55); border-radius:var(--r); box-shadow:0 0 0 1px rgba(98,252,3,.08), 0 0 34px -10px var(--glow), inset 0 0 34px -18px var(--glow); }
+.sign{ display:inline-block; max-width:100%; padding:clamp(22px,4vw,44px) clamp(14px,5vw,64px); border:1px solid rgba(122,216,60,.55); border-radius:var(--r); box-shadow:0 0 0 1px rgba(122,216,60,.08), 0 0 34px -10px var(--glow), inset 0 0 34px -18px var(--glow); }
 .hero h1{ margin-top:16px; font-family:var(--display); font-weight:500; font-size:clamp(1.9rem,9.6vw,7.2rem); line-height:.95; letter-spacing:.04em; white-space:nowrap; }
 .hero .kname{ margin-top:16px; font-size:.95rem; font-weight:500; letter-spacing:.32em; color:var(--white); }
 .hero .slogan{ margin-top:40px; font-size:clamp(1.3rem,3.4vw,1.9rem); font-weight:600; line-height:1.5; letter-spacing:-.02em; text-wrap:balance; }
@@ -136,8 +136,16 @@ section[id]{ scroll-margin-top:112px; }
 .bridal{ display:grid; gap:36px; align-items:center; }
 .bridal .say{ font-size:clamp(1.25rem,3vw,1.7rem); font-weight:600; line-height:1.6; letter-spacing:-.02em; text-wrap:balance; }
 .bridal .body{ display:grid; gap:6px; color:var(--soft); }
-.bridal .card{ padding:clamp(26px,3.6vw,40px); border:1px solid rgba(98,252,3,.5); border-radius:var(--r); background:var(--black); box-shadow:inset 0 0 40px -24px var(--glow); }
+.bridal .card{ padding:clamp(26px,3.6vw,40px); border:1px solid rgba(122,216,60,.5); border-radius:var(--r); background:var(--black); box-shadow:inset 0 0 40px -24px var(--glow); }
 .bridal .card .label{ display:block; margin-bottom:14px; }
+
+/* 사진(v0.1.1) */
+.shot{ margin:0; padding:10px; border:1px solid var(--line); border-radius:var(--r); background:var(--panel2); }
+.shot img{ width:100%; object-fit:cover; border-radius:var(--r); }
+.about{ display:grid; gap:24px; align-items:stretch; }
+.about .shot img{ aspect-ratio:640/488; }
+.bridal .shot img{ aspect-ratio:840/735; }
+.bridal .txt{ display:grid; gap:28px; align-content:center; }
 
 /* 메뉴 */
 .menu{ display:grid; gap:20px; align-items:stretch; }
@@ -212,6 +220,8 @@ section[id]{ scroll-margin-top:112px; }
   .snav{ display:none; }
   .why{ grid-template-columns:1fr 1fr; gap:clamp(48px,6vw,96px); }
   .bridal{ grid-template-columns:1fr 1fr; gap:clamp(48px,6vw,96px); }
+  .about{ grid-template-columns:.8fr 1.2fr; gap:20px; align-items:start; }
+  .about .foryou{ grid-template-columns:1fr; }
   .menu{ grid-template-columns:1fr 1fr; }
   .visit{ grid-template-columns:1fr 1fr; gap:clamp(40px,5vw,72px); }
   .visit .mapframe{ height:100%; aspect-ratio:auto; min-height:420px; }
@@ -266,6 +276,8 @@ section[id]{ scroll-margin-top:112px; }
         <h2 id="about-h">For <em>you</em></h2>
         <p>이런 분들이라면 꼭 한번 받아보세요</p>
       </div>
+      <div class="about">
+        <figure class="shot reveal"><img loading="lazy" src="hb-care.webp" alt="얼굴에 투명한 젤 팩을 올리고 관리를 받는 모습" width="640" height="488" /></figure>
       <ol class="foryou reveal">
         <li><span class="n neon">01</span><p>트러블, 모공 때문에 계속 고민하고 <span class="nw">계신분들</span></p></li>
         <li><span class="n neon">02</span><p>얼굴형, 바디윤곽 관리나 피부 개선을 원하는 <span class="nw">성인분들</span></p></li>
@@ -273,6 +285,7 @@ section[id]{ scroll-margin-top:112px; }
         <li><span class="n neon">04</span><p>기미, 잡티, 처짐이 신경 쓰이시는 분들</p></li>
         <li><span class="n neon">05</span><p>시기와 상관없이 위 모든 1:1 맞춤 관리를 통해 자신감을 높이고 가꾸고 <span class="nw">싶으신 분들</span></p></li>
       </ol>
+      </div>
     </div>
   </section>
 
@@ -313,6 +326,8 @@ section[id]{ scroll-margin-top:112px; }
         <h2 id="bridal-h">Bridal <em>plan</em></h2>
       </div>
       <div class="bridal">
+        <figure class="shot reveal"><img loading="lazy" src="hb-bride.webp" alt="베일을 쓰고 웨딩드레스를 입은 신부" width="840" height="735" /></figure>
+        <div class="txt">
         <p class="say reveal">예비신부, 신랑님을 위한 <span class="nw">1:1 플랜</span></p>
         <div class="card reveal">
           <span class="label">1:1 Plan</span>
@@ -320,6 +335,7 @@ section[id]{ scroll-margin-top:112px; }
             <p>개인의 일정, 예산, 고민 부위에 따라 예신 맞춤 스케줄과 구성을 직접 설계해드립니다</p>
             <p>결혼식 전까지 가장 빛나는 모습이 되실 수 있게 실질적인 도움이 되는 플랜만 제안드립니다</p>
           </div>
+        </div>
         </div>
       </div>
     </div>
